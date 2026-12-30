@@ -1,14 +1,81 @@
 {
- "version": "3.7.1",
+ "version": "3.11.0",
  "packs": {
   "3.7.0": {
-   "sha256": "c551fa69b93c7a0284d17348e5f38256a3163a3c486683b3fcb46602d2c413e6",
-   "sig": "KhZ9eqvHzxfl8zlqAUbDvFjoifFS33H0zBeoBK3cFlx7TgWwc/mjmf48+RYAqTqxbFzQHJ1bNRpfB5g1MGk/YLFadD4TLJTt+Qu6Z/E1zFBikyNSKqvpSqcVZojXn0qYeR9jQVfmDoEwOfEGLLaN7h4TThhVTBjzaTkillpX+xkADIxcUQsIUQrKjiaRx3id0RTERkQRMnxx4cVue8brNPE/26Hyc8iJv2oUYOW0x/j98XL+zr0rNviI88nM44p5PlsS9886XFzZQ33H2cdd1Xru0k7xvIsUdXk/XlTDwSXSaUBHJ7IIkiUoOTR318LDPTnTHNqyh3Xy5jpvpjvJYg==",
-   "size": 107696,
-   "file": "u-3.7.1-from-3.7.0.bin"
+   "sha256": "72b2047839b6f2164bf577ccaaddae0d46a8d1e72af79bcbd644abaadc879842",
+   "sig": "feJ1p4ISIn/3EXJkFSVGnvjWqSytdHLFkB/yLaYBUqrtszfLaBoZlPrKJGlf9OMxJROM5t/6UjOLJRza+eJn99X6OBq/ZaPpnNFPC/4grKkmoc198dJJsfHBbIzgFlHKAXRjmMDLIcaqGPfUCxLjDtwUbjaPY5/qot3MdHkz751HOxlzQFwtd4bp0+4lJwoMJK2orM9zkCsgiLEf4VtKHJ54zHAsoL83O4vzsXzgo1/7IoUGhjP97FUmXfaegHOIvBuBpWxonUfGR1UzIY283GH5zXdY7JwRVCPVoYhsPRr6WrAWJB3ZOgxqDYo1CloVx9OMiybhDZFBauNNs7wxPw==",
+   "size": 455472,
+   "file": "u-3.11.0-from-3.7.0.bin"
+  },
+  "3.7.1": {
+   "sha256": "c4469c02feea742e4d10ed4856fbbe7b57f9f94040cde4bb5a852bc40a042c5c",
+   "sig": "EVWhEVaoq2rEbPqlQYTyqcpGE8FqCBGOcj0fCiw/T6fgmBwKWd2PCFATqHvpbT7/ZvBj7j3Tsba8OG6HbttrAE4Imw9fjgPQW3J42v/gC/HdMj3eA/7X95rARD25tEDte4WpIVcnSo8RLp1ytLw1r1Z+KAS2OumyUKsNjLBYyLH6fKGNjhPHY7MSViNmKZxFSyI0FkBvSy60nujZkjXPigt4TD5CBtEcI2AInTh1ycGS7MMqtCZjJBuDCmqtYOvga4+XMcdzv80ZYQl+t8wWZYIyID/mas0gAqL3VvJufiqycYsrzHsX0VbPxna1vpq6bUViFwl7lzRAHYIFykVJtw==",
+   "size": 455360,
+   "file": "u-3.11.0-from-3.7.1.bin"
+  },
+  "3.8.0": {
+   "sha256": "8c5a2cba709b6e8b8a5c097e157739706900bd68d5531a5ae5b0c9bf4b60df24",
+   "sig": "I8U01LWLvpndLJu1FTn9tKa+da6Al2X2XU1eeCjRJn4xNvQswxHQ6WW2nt7Vq1NLwuvOjThMP/x79F2vFy3w0V+sdWI/bcxIazqnpTuPews4Yv7JRs9Z4JyG8bRTikX+GiRVP6YznKNe7kF2FBa7AzUQgw2v87V9R4/qZ2OQKJ2FSuGgAFlyjbO5c8gmm0N8PsVuvvbnVpLjprRHjaI51MlaULYUEloXF8EqGa3SuVf3Fu1jsFgu04tORx0+zKQoI/F19gbmNyMzyyZn9XnS1ZbIPYyVUwiuwXdKxAK7tPxxtVt7LQQHKBKQPo+gP2Do60xmYVVxkNOPzA9wN2SqBA==",
+   "size": 193520,
+   "file": "u-3.11.0-from-3.8.0.bin"
+  },
+  "3.8.1": {
+   "sha256": "c3a9676319013e7d5c093126878c4dccf5459eef3e1548047dc8e5d771f6168e",
+   "sig": "EBprNfTkQ8nqzOzQuT0k+QuzMTA3O+ZOz+5Nm2zJS3RhL7jmXzqsPCuPWBJ4rNtaf4lKI+dsY7ccxSjRA2PerAMqfQfyb5iPWkTKp8BPLYXawZbQyjMLPN5Haw1zJfl5oBHLCfF4ECjh/uY9P8P1t9nBc98koG/41lq6rUD7xrIhT0Wc2woFSHZOrXY+Y7qhmAivtu1qiEPaWF2p2rwEu4gimTltjtVzJJ7Rdl135s+wjbBpDPh0+9WCNo+SihmYi953KsvsABWnUTzkvTEPqmjNFh5ox2cEksimOO3c/lqHVnlbkBcWOSV1uLjQXeTVY8JN3HjuiPwxMOqW2Vdv4A==",
+   "size": 184624,
+   "file": "u-3.11.0-from-3.8.1.bin"
+  },
+  "3.9.0": {
+   "sha256": "102b42c20998f5f7a77f485c586656326b9eaa0f29387e5ce41bf63a69ffb9f6",
+   "sig": "j+On8JcxBAvE1cBel/QTTabb7tKNwNaKnv0y+B0/ESQsoeeUSLbmGd+/iG/34f3KhG77auHFMoymPQkRyWIi1qhPH0lhrewUPAk3zrZRZiWmIQVSYGPqyjZJ9rdIPnqf7VxLMP9cGrn/FKIQykWHAh9GfBwLyA0g2/yIXNHOnvDAGnNMLhijlPO4dXqDpoAxomzK0vUWIaUxVXlCmXA9Z8CUkyUrZwClCs/wkCDT/UlKOjmQKp6UjeGWw50hifA+H7y0AJClCADyiQ0sT1WklTJiFoNZRj8R97RfmLjSvUIgF0D4ZgITsS5JnSKfvOaqToNqh1yF3PA9tMDbj8r4Kg==",
+   "size": 116416,
+   "file": "u-3.11.0-from-3.9.0.bin"
+  },
+  "3.10.0": {
+   "sha256": "c5a652d73e97ecddc3a1fb722bc5d78fe939ba342a9dfe99d459c4f2561a80f6",
+   "sig": "fFOv7NdVvJZES/0+YENQ0ZaCU7G+Tk1Chr+jtxkKchL3qmFiOwfyfNI4/GY2tJ6inIJSZcUEIhIeUyQkuMb0LXQS2QrpNBqOZB1HUeAKUQkAW1te+6s2Yrm/tfvvo4KTAIDXYQVKCxv2kWbVpgD0giUugOizAZbokUWDjClNJIGu++/cK3toqvl3WNydlkLh5Jn3emnjDFh2+BV5mGpeLDmAoxpkSUuAXfkncB8cB1hCXdNYZ3m0h3dQOhxu+s8lkgC6eOHPdutX/tyssnte/ge5i480/I//Uwm8tcQYIdylm6LqBiL1F6JmqTE/mP/v0J8AfdAMK192YyNEVR4axA==",
+   "size": 116416,
+   "file": "u-3.11.0-from-3.10.0.bin"
   }
  },
  "history": [
+  {
+   "version": "3.11.0",
+   "notes": [
+    "Every computer now has its own holiday decorations, made from its own parts.",
+    "Screen savers, holiday games on the monitor, rack lights, painted roofs, drone shows and more."
+   ]
+  },
+  {
+   "version": "3.10.0",
+   "notes": [
+    "Valentine's Day, St. Patrick's, Easter, July 4th and Thanksgiving now decorate every computer too."
+   ]
+  },
+  {
+   "version": "3.9.0",
+   "notes": [
+    "Christmas on every computer: snow, lights, trees, Santa's sleigh, and a hat for BYTE."
+   ]
+  },
+  {
+   "version": "3.8.1",
+   "notes": [
+    "Pop-up messages now show at the top of the screen.",
+    "The \"New to rules?\" card has a Hide button."
+   ]
+  },
+  {
+   "version": "3.8.0",
+   "notes": [
+    "Holiday decorations in February, March, April, July, November and December.",
+    "Tell BYTE what to do: \"watchdog off\", \"set the limit to 85\", \"open the lab\".",
+    "The watchdog is one switch and one stop temperature. Off means nothing stops your overclocks.",
+    "Hold to tap is faster.",
+    "The BYTE chat box stays above the keyboard.",
+    "Lots more spicy lines."
+   ]
+  },
   {
    "version": "3.7.1",
    "notes": [
