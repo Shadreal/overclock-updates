@@ -1,0 +1,26 @@
+{
+ "version": "3.7.1",
+ "packs": {
+  "3.7.0": {
+   "sha256": "c551fa69b93c7a0284d17348e5f38256a3163a3c486683b3fcb46602d2c413e6",
+   "sig": "KhZ9eqvHzxfl8zlqAUbDvFjoifFS33H0zBeoBK3cFlx7TgWwc/mjmf48+RYAqTqxbFzQHJ1bNRpfB5g1MGk/YLFadD4TLJTt+Qu6Z/E1zFBikyNSKqvpSqcVZojXn0qYeR9jQVfmDoEwOfEGLLaN7h4TThhVTBjzaTkillpX+xkADIxcUQsIUQrKjiaRx3id0RTERkQRMnxx4cVue8brNPE/26Hyc8iJv2oUYOW0x/j98XL+zr0rNviI88nM44p5PlsS9886XFzZQ33H2cdd1Xru0k7xvIsUdXk/XlTDwSXSaUBHJ7IIkiUoOTR318LDPTnTHNqyh3Xy5jpvpjvJYg==",
+   "size": 107696,
+   "file": "u-3.7.1-from-3.7.0.bin"
+  }
+ },
+ "history": [
+  {
+   "version": "3.7.1",
+   "notes": [
+    "Ask BYTE where something is, what it is or how to unlock it, even with a small typo.",
+    "The nitrogen button is gone. Freeze and Loop stay on screen once you have nitrogen."
+   ]
+  },
+  {
+   "version": "3.7.0",
+   "notes": [
+    "The game now updates itself."
+   ]
+  }
+ ]
+}
