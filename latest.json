@@ -1,62 +1,101 @@
 {
- "version": "3.14.0",
+ "version": "4.0.1",
  "packs": {
   "3.7.0": {
-   "sha256": "e2c0680517df4af54c414fd953abd4c65c75f4968e4c6dcc02d88305e8e82bb9",
-   "sig": "OxkvcBtHR1nokGpC8BNzm0zsIHiTx0Hb0YSbjuF1XwW2s1grlnWRLwPGbHWZMJQdblsiusvumgHdcJIVO2EID8C0hg1F5hL4GTTEr4UMm7u830rwXYJc7Fp07M2Ne/xS6DZ0de/m4UtUrgg0KCwS5Y/4trD/rvFkwcynP7FVVTUMjEiHvG/0Vhy4W89iDwFcV5BDfZSqMftl3/a9ERO72QmZ5q3JkqO7kbWT7jIAGcQ2GBfsTzRUP4yPdFeUGp7tEawKCwga/tFXZyLYSQhElDF0dv9FosyG73Zw6BpF+yuFgEEo9AB8YQKnkHJRHw4ZVv9eYiKqnjCRSzK6Rs2IqA==",
-   "size": 585952,
-   "file": "u-3.14.0-from-3.7.0.bin"
+   "sha256": "dab59b1f4433cf4505f7660b154ef51c15a6b81adae60aec2fea8b2e95078146",
+   "sig": "XaGwuGRyodV1W8itHqTtliY2JKwlUcrerU2esHzfwfCJuTKznFk68TQAhl7NSHP17vaJk03YgcLVa1V0UUcbAFji/FZ+F11eRBIwQ0lSbRMTM0V68OIdKglKKO+fXyzJhI7b0fJFLoBWRVmpJR62lTSZaOsi+hYEnwimDok0cA+X3tJ1wm7ZMXdWkom7upLgN3S6OzIHO9D94Fp4lac0Xj9HaaqPFPzGwWpWq0lMl+fmNvEX1MCjJP3tx7YTh/pzA2C2iX4Ruv171NBhjt5rgEJweuXPne2I3WHatvANVu5sHIUnQHmH32pDYV4l7FV5P1Bbit0n7iMvn3e0q1YClQ==",
+   "size": 634864,
+   "file": "u-4.0.1-from-3.7.0.bin"
   },
   "3.7.1": {
-   "sha256": "d136e51f3b9f51e122940282e17ad3207fbd59e1a66ca4cc914400943ced2e01",
-   "sig": "a+ddY6Y+lXaWs74kDSXZWYSjT/jKXS+1rVFxTpuMDErTwP+tU9g3WHcuxmnXdGTfu5/BkmkwH0ltPrRM7SDs6KlvaZL4/QhSi5YkRRjpnvLvbROcGaO1XZJEv1nKZP+yMVVRi1K2bUwb/mVp5IB9Fen3MCwTzbpYqqoAFpjmlkZ3HUyKw3syQ5RFmDMB+uYUxXnglmoJtfUt2NV2dSkFCB5xrMsssh8Rxp0AIfPGlJyjw3reiUEW82tpfCaiP+DFD16HHOh7n8jzVf8+gp2U0NrXgVbmn0X5rOqqWCE8ajnx1jcYTTNrjbMFfI6mH9IrD4XQgYCNm4GnM5lDqNWrYg==",
-   "size": 585840,
-   "file": "u-3.14.0-from-3.7.1.bin"
+   "sha256": "4e108d043d89931bf783d42be47b5e5d73673000b8bf1f69450bc3772154e358",
+   "sig": "C4IPNlgHvYtcUcRAXLFOLQeyd8b7wMsH2+U5Lh+9JY7cpfc3IBCqAQ1gYJ8t7TyfFLJG6smRM1t0xzQxKbEmmC2Qd9jR/YaASQ7FPpUeinaKoSglIx6HXdwBvovTabPow1jfx/0IG51HQNKuOm0rU3Dp7Wtx68eJTF4Fvy/mtW0M7byBz5j+j4iMR2kIrV7sgid1IQ126JxAfV7CLktucRfgUqR2YmBCbw3y5ewXkedc0JL7spOGb9nM86oIsfF2kK2Cr95zSZXFmqUHAPtis7I69k8UH73nbzL0J7Ra6hjWWNXQOyDbocI+c/uZU515GVtz2JgeLEn+4KtFjM4AHQ==",
+   "size": 634752,
+   "file": "u-4.0.1-from-3.7.1.bin"
   },
   "3.8.0": {
-   "sha256": "793576543ae3a13d7d68cbf6e5cd51eec96e2d16c3eff4fd03e9136c9ed39689",
-   "sig": "oZseBz+X3iyAB0d52P4lbHxJvbPKysSFdATGMg7a9Z4WBY+0nyn0iWzBLQUDtakcYyiGCgHWBQpb9ns0gwmuU+ODTRISN1SORf8zYXW5xABl7vVhXIE7HfBg65vV3Dy3KqliKvMcKP9sPcd/jyzy0s7LSraKlOVZRMy4XL7o7vF/Ein7bQO0I4ghQ6DFnPiRP9W0IrzgyeiqejRBM82l4NSeUwH+rxvy1Sb5wxTekpQ6o5NAyU5a1Hfk5PKaAxi2JH8Fy24ah1FtBVcUjmRie4HzaVJjIQuPgaF1bVe+lENXsSA0RWWUqLGQfeDOFayCcZoGmB1kuMuy/mZJcpz1xw==",
-   "size": 585600,
-   "file": "u-3.14.0-from-3.8.0.bin"
+   "sha256": "b533f3fc414c35ee18746be6656e8769d21c8a270c826e11b6984a87b71bd130",
+   "sig": "PTS9Ttz0BnofbFVNCegb3MYpY9l/kUfJplCbjk39uoKVbtA0p+qqxiNG8DJ6Jn2MYKlM0EhSGJr/cB2MsUimWtrS5HBDlK6idQzYwSqm7sLe1QEKhOjdclntRJ0YT8BsMHLjFGDzFdGzkv+2CZzj0hy7s23qH1xBgBhyLfLyWS/X6/MyF53fSJqe7rantq8YQNEfJr+HZG0fYkQ/ZvZh91r8kGS3Ry1SzjMWlYKoBl/c32EdvRzLCU2b5DoYezY0MC1DpLGEwb17L/ViyZxtrnHc5p02CDOzEER8JpmIHPKa5Ub6NG+sBHoIIVS7/Ppvfbgfhnuuh70zp01+B0MMhw==",
+   "size": 634512,
+   "file": "u-4.0.1-from-3.8.0.bin"
   },
   "3.8.1": {
-   "sha256": "75398bc6cb32016477c9e96127de37288d92fa05c2f35c209703f6dfdeb09039",
-   "sig": "UQVKDwzs1fvLYE0nPjh4E1sazZNwevmE0QvxIY5IZkOF0RvohjKlaeUKQIj92Zxkr0H019FCGuMqBLJUp1FiSkOrJegz66AQ48S1s2auC+ENwHzyENytP2oh0tYe19F8s4ryW8RwLnO2PpNrFbGMok1guZZC2fTCmtFzt+SkSAqfnOo0B398ZM5/I+PjIqbkwS/qEFSh5KrBJSiFPd4KVF4Q8vY8x+CL0A+Q3dmUNES15cZPU12+/rEsGdhJ5BkD5hBw3FM/TPR5z7yRNtAibJRAsv6qQIXs0YPyp5YkqtorAUSDHzxTb0f0dOsy8CDDSa5p2imPL7Ckp+avNBGKSA==",
-   "size": 585600,
-   "file": "u-3.14.0-from-3.8.1.bin"
+   "sha256": "ca1222153ee9f0fc62712049c37dab96cd8d3621470a72361a59e1064386c449",
+   "sig": "VOnmr8hp4GDFpChCQrZ51QnWoCGZW8qRmZxPXPG8J6bvIH7EWbJ588EblI82yltX0hbv8hKGmgdHBnhPE6gETpRRoMToA4xZpIeVWaBGpMXDW/je0S0mDw8ky+s6hu2NA1GzFsb5m3Ohtj0HoJisDkQIf6OsofEQi/cj1CnaH59gVoFvgtBFVnGZqvq4kQdGCidL4xKThCdD/8XXDiO0wRJ3PvQafFop1U7Q+L5V1tUp0sQdROnQRV+db7TYfMqGo4dZkp+8kPoxXsOEnMD1CSgmaFDWaJXVbKJu+M9K/gLWmWX821Zz8fy90IgMCGqavbFaPq+gG5AiAUOUQ9E13w==",
+   "size": 634512,
+   "file": "u-4.0.1-from-3.8.1.bin"
   },
   "3.9.0": {
-   "sha256": "0deaab9eee04b52d6a49b2196aad844310e598f9e76fa3cd94d2346172647f33",
-   "sig": "MWwg6jAAztSagrbBzQrEknbQ2tBETMsMcibxnzvqJEdJd3+cJpKgEZ0E+DQ5LliHnon3YnWPRu/xbViYGU7ArE7sFSixEPqSxXu3xvdv+LsVxb85tZ7R/lx47wvl6sLi9QYXgwEK6rQeZBevsf9fGW4avtPZiOdZ70aL+O5mZ8NhECe2M22ENbVYqIrpniWSuaEPAwo4Z8LSWBJE5Y8uWYtmzIGyCaDCRaCoOLeKw6xoz/qABBC6/SgCMlg4ukC85hGDTYAAxtMVcHF7JfWjk3mFBFiF+bEvjYxj6VaVyIswLn4r17gtoZbkP0CJckZ0ebnWfoShB5neqexXIydb8A==",
-   "size": 568992,
-   "file": "u-3.14.0-from-3.9.0.bin"
+   "sha256": "32bbd2cf128ac8fd838660a8d2efcc495f1891e9686f0ec8014b0ed0eca5845c",
+   "sig": "N5JxQfzb0fJlzhTHT4Up0yvT1fcdcohhQCV8SPtPKnHB2lXJxBv74ZTD0q01iAZxXjC8ELUr8Fumd4t8BBPt8mmFU1V/zbrwDBezlt5M4DvmmVuKpxftUI6DvA1QL+ySn45bMXxgKvHKLyRpfLPC8w27mKSmnR3+zlbJ4OR/VDBNBlVL0kEeq83cKQvL+mSZL+c7G+xKFpPlgHocVW/Z3R4OI+CWj1pL9ngQ6eX/xog06hUZbMRWfmBgoczxSrVg2GAC5DpOQXmsLwJiicnWULD9nkRntTD/GG7aXfkMgrWedhepjBGZf3I6SDBYgaZTeGK4e556n7GeXSzsW9Z7Ig==",
+   "size": 617904,
+   "file": "u-4.0.1-from-3.9.0.bin"
   },
   "3.10.0": {
-   "sha256": "772061801df467e7e8801d014682017a567d976c56caff35ae849fe7633c13a2",
-   "sig": "LzV/M2Ouf+AnNb5lovnXjPiJuraID8a+LMs8UDVx6OZg+LUYaK2r+eUe3O34Ppi1DAITmvRRL2qvwIxGjWq1zcC12o6+75xLW0mFJZ/iEtkURB3DRiNlDiyaknUluRXze7tPxPuM9+QL7jbvfBXJddo3KKFVCSLnGzX6Ud8mWaVVc1rqHX3/KmIO198Vk5bzWyBMKcAAWdwBM68u3rqzsSD+ZuKzynCUp4UlQaiA+0mHbEqvTiRonP46TU8NVCduuAOw2AXR1rRNkCUT5psaS9O8iW/eif/2czjjMBT3L/5bUvwZZo8bw8WrBt62jH2ZLQO7n/W5YJbPDb+5KUjNIQ==",
-   "size": 568992,
-   "file": "u-3.14.0-from-3.10.0.bin"
+   "sha256": "4ea06b1190eec2bf775cdcfbdf8916d5813244981afcbae0e7a147750f9eca5a",
+   "sig": "U20dbKyx8poHf7fPqCgSSW8BjNEq91DiL9Dm/z4+FLJy0KLzXgW6QUQXscvRxE5Ug2BbVegK3KS0x6riM4AC4u2WrbIBG7mtB+1WBuVaUqY1a7BrUl3Z0bFfYV6h3LoXfFwmKPECV3kh94UONxe+nhDnYJDSItiIURKq2gn+mnYM2v8z8WwzRpGgkK7Rc+dEIuzQBU4HHlqFh5CLBN5bUBErhjcx9jLF7TjGavkclPw1iiG0at5u2hZ3VuusTdiaqwsZHN25bS2wlHenZKj4cJ/513nsaHhd0mxh1ZdvjajF46T5uqu3PB86PAUTk6IGSUBs+4fwgnQLCkEti+1lxA==",
+   "size": 617904,
+   "file": "u-4.0.1-from-3.10.0.bin"
   },
   "3.11.0": {
-   "sha256": "8da61e0b5de95c9be156faaa49d322439014fca0a5b103b1b100ad1df31eaae7",
-   "sig": "DH/wOfrei6wkonJiFydZLCx1x1O4EOm7YOM/S8uS9qLfjK14EJ3619J7+y7noQv1lvfYO8EgFulNTv3xXigPzk6zbkR/3vW8AZYN02ioY8pF1pRnYT94H3f4VBc7Nl756Yha3VUMlJvriqL1FhBOAEIIGYlpmLkbDiklfrjBmatJeffxn6ErwDLtX3qtDOOdQfx+DjtbdBgdwS8N/Bwtt4VibhBJ7NYY754FkvwPbIoP+EUOiW5BUhdqqWZbf3UwjVykCBxBto3WXEnFTkt5TR+n9EXiuRAPa7kdJb54tlizbusUF7SfoyVEl5D2Hrd6qd0suWh4EV5cS7I6OY76Kg==",
-   "size": 476400,
-   "file": "u-3.14.0-from-3.11.0.bin"
+   "sha256": "c713c30f6c66262b73d37dea2db54e7dcb7b9f41a232347ed05215e3148916ef",
+   "sig": "aPRhoc560okcqXqVLY/+8sJxHC/2I+sDa7Gju045Lb3B8XvAc2xq92wLvzp5d+7kJS8wi3BoAcZS8HJg8ORwcetgJHkwh15NtXAcSjR7dWktPIHUVTR+LuXPWF46GN7QC9uXFyLGzHVPhFF7ujvlihdStZ7kqrM7dFFAfLetEHFVi5mt8ZXCqTkBr6MuA4SCDHnJJhcaAWKcNl2zUioa7fFL5KRLKs6uxqyGIaVmclz5OlB3teI96hk/avtDyL4lBkqmSVAaHJicns21+/0wvxR6EhqHTN+W/+oyB4v9LS0xvqQMSq8kF30mUPQopBLc9peIJUJhedkj9H1aLuSwzQ==",
+   "size": 525312,
+   "file": "u-4.0.1-from-3.11.0.bin"
   },
   "3.12.0": {
-   "sha256": "9692539a1f56a0ffc3565ce9b16d81acd106805c1c310061ff2ce7897c20689a",
-   "sig": "Zbm+K//ZYgpTbee9YQ0KraAeEMl4avvJ0P7GLvFqj1diNH4AwPQKJ4sxt73ZdebKfK4mlm6ZQPPSH2GxGGCcW8ChupsLF5R+YvlBn/S34RGdL+PmU2uE9rH0gxR+YvM7yiPDRSn6eLGvstDdsy/3mwhnoE6TnRVmVIlOdy26TNsR50TTlLFROtMblCg13xfVXgVXvWZYJqyWdWBtMH2QMYCX+H0Alvn+ljWAtfyNODM03MEX8AYBqctMYJeUvkVIbllKdLREOwxz/QrQDvJwCUvht2VqEf/NAkjP6iUPTdTe/HvqE1/mw7nAupiZjw7Uq5oTzsQl4HJwshYxTHlPMA==",
-   "size": 366240,
-   "file": "u-3.14.0-from-3.12.0.bin"
+   "sha256": "1adbc9a31fd0209768a55634d13fb37b9579ea4e239d3aae36fc7ee2b79aca2e",
+   "sig": "c4fNwkWCnHPVNwECva3tjIlCb66AWT7skmbN85IYP5Hc1vrnj7wy3zedHvewTIxdLh0W7nT2czv7+i90yw2Fnh98BckacOhJGhqaVX/XkjnN65ugsASAP0ygd84kA6NPiupIR0I0RmSVrQcDZudJlS4F75+KTqpDAdbgjSai4MnXPUATmkIwG2CQ0Fnz/mDhmhkomqj4cN1H6X76E+XsKQqnEh6ajSW0SioetNqrgWyqAwBStB6aPBkWtvGaZdeCOonrvfUJhmSQ6iPpOzonRclmhRP2TbhDeFBDBeTb99UuHkXpHRtZrc3+FkpF1rcpw7ooNSooZKcalew3DOfy8w==",
+   "size": 422672,
+   "file": "u-4.0.1-from-3.12.0.bin"
   },
   "3.13.0": {
-   "sha256": "4662ad9cde52a2990e7d1648ee7b9d0f8dad6c59675a34ddc282ae6bc685bdb4",
-   "sig": "O3aU2zEBHNc29rFrwsrPVs/nqYvC33SwvMOPdww60ikv26ntrNb2skWZzjjibvBAYhA4y4bgBFJDdYT/dp7w9BGAfnktkRD9523ePmE3GRDQmvtUe74I9IzkvaeHc5x4eqL6Ka3PJSZWvNbYoiJYNfYxwlSojeTW1VgqrUHTPHTX7KW7A3nrFrw856S4CcqjytOaUil/RugMj13vqSopw5H4+8SpL82vIjQtcGFyEdbRwkf61nyuvnNACRNDh4FgsCecl7hD880Lp0ZYhw7tNFnCIBiwwW8iE7xfmtFh3oC6eFlU1baHXqc28CMmTSnO9DiUNAA2pSKTZaPXwtfQAw==",
-   "size": 233760,
-   "file": "u-3.14.0-from-3.13.0.bin"
+   "sha256": "659ab7f5b8f8d943d821c29f6a5358160b8bf9a37956dc60b157c3720c22463f",
+   "sig": "DS3wZ2KeJXonQrszJiSfqsqqr8aLsYfz6WhRQwIhChDrx5ERac0RSI6zHYi12Dyf2VsjkHOqHbcCxFqTlis/QXz40oOnXJtob5I/tLurh/VA45QjEiBJ36xWioJHdMRBi0wdBTeJs+qnfyHgX4BTWy0umi3ewJC9InNUN+Wp4Ue9kH1vBRt6q0kS4HvlpgDQAc/V8Q/SyxQ0XAVn0FEKFYnNc0RwAhfMH3PeBeF+/gYb/Ywc5xalMi4mpT5jml53a3G9YhiHFT10DVWkQWLsA+AfGzkSwHBaX8yjg4ZxPAjT8PilkTfWZ8xZvS+T3+LDWp1JmQK9HhKD1yMjJnD6Iw==",
+   "size": 290192,
+   "file": "u-4.0.1-from-3.13.0.bin"
+  },
+  "3.14.0": {
+   "sha256": "1cbad7ba0949366492088b2641ccb47c06d0ec54e275534ccebdf3f2dba7a3bb",
+   "sig": "DpU8M5uvBEknKMYTleBeFi2J4wPBzf6M5eeuD+tqqAC6OWrhLMRHhQsftKekHCoDQ6cSo5PuMDB8AheG8o74NTV76OuflI2rLZbbl7aWFH/M2ZZfTtzfCgXmGfk3SlrtkS2SojcgZdcK9Y8idDKXLCjU5v3eNozvFJuNzZWtwQZzSM6W6FGHntWazYHVRqWbtALdQ5p5s1Mf+jxcSO3SObU643B8AUhnVwIyAjWHtVvN7PVLnCNwNpD0p3yqT3O6l94WekzO8umh6YZQFH8SjokMejHYBgaExFs0nsHS+q2PJUQ+2/DAHVhZTOJm6yU1xjaVkldierZtog3IiRaTpg==",
+   "size": 281696,
+   "file": "u-4.0.1-from-3.14.0.bin"
+  },
+  "3.14.1": {
+   "sha256": "dd41c123998a51ec28a5b135de0cdd19f828c20ab0dcf626ee46fce63cb42834",
+   "sig": "NjlcNj9sH5I5SvEhI+HrcNpORfBkFECLk/L2T38YwLeKQ7d38ELhCA6Mg5rmTjBmvohWP6eXXFXGzv5M9+aEFLD1Z4JDJZFBYzjv9qTnzBpiKxlAcXm9NTqKHHLwNiZpRgnNvLNJVnUsIT02Oa9qzempoMOMZ0xd2cQUh9eWZwOo3LkCFF7scyn80xb4ZpPCGPzI5nHOyfCQkNS9PHHUyTpU70bhVHFcW43D1nSs0jPFb3X2Ou6LYdJcRfIBydL3CMH6hM2KuZImBnDbKE31ZiVjUcF0tqTQ7+HNP/BLoxjAZ4gL0mnVicsJenEUys4KJ/gfUWTFe2qKvOSnnkQ30A==",
+   "size": 246128,
+   "file": "u-4.0.1-from-3.14.1.bin"
+  },
+  "4.0.0": {
+   "sha256": "b41a2866114bc6428a3ca4b272f6ccf7651679ac0ae6ea12df4ee841699aec06",
+   "sig": "Y8UTVtL42nLwRfYU+tMpWWjPDozEqxt4IqJ8t3/e40OkOKplKskaRk5MkFehwmIKHWOat+GddMXjc6kXaEk521OVl3qE0ny8THz/mIE4dFk5pFIr0S/puAZpzpEOoV/ZSWCP/zf2qqJ50h16bIvwd5D+0lwuW7e6AV99PhL6y8dxl0+Zygqi3evP0D5ig1Fc/WT/q9ssivotFzmerHTWmj4Mn4MchLY2Dgi/TMf8mvVUMW4N2rSIZNN3sMqgSo5fT7drrSwK3El63Mc6tJZHIhE5e/9m7pf16Na7giqvwlshLlR31Zlo1a7izA0V6YfKpuk8CczFSOF0nsOyy3x79Q==",
+   "size": 51856,
+   "file": "u-4.0.1-from-4.0.0.bin"
   }
  },
  "history": [
+  {
+   "version": "4.0.1",
+   "notes": [
+    "The city grows as you finish projects: a small town, a bigger town, downtown, then skyscrapers."
+   ]
+  },
+  {
+   "version": "4.0.0",
+   "notes": [
+    "New: your own city. Once you have built Computer City, tap FOUND CITY.",
+    "Place buildings on a map. They make Alloy and Microchips, even while you are away.",
+    "Build three big projects and watch the city grow. The first two raise your Cycles for good.",
+    "The city is kept when you reboot. Your computer carries on as before."
+   ]
+  },
+  {
+   "version": "3.14.1",
+   "notes": [
+    "The last backup time in Settings now updates right away."
+   ]
+  },
   {
    "version": "3.14.0",
    "notes": [
